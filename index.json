@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T20:42:29Z",
+  "generated_at": "2026-12-11T21:50:18Z",
   "first_date": "1939-01-07",
-  "last_date": "2026-12-10",
-  "draw_count": 7433,
-  "wheel_rows": 77638,
+  "last_date": "2026-12-11",
+  "draw_count": 7434,
+  "wheel_rows": 77649,
   "wheels": [
     "bari",
     "cagliari",
@@ -20,8 +20,8 @@
   "sources": {
     "primary": {
       "url": "https://www.brightstarlottery.it/STORICO_ESTRAZIONI_LOTTO/storico.zip",
-      "etag": "\"a8db5-6624ccff22bf1\"",
-      "last_modified": "Thu, 10 Dec 2026 19:45:06 GMT",
+      "etag": "\"a8e15-66260ededaaa6\"",
+      "last_modified": "Fri, 11 Dec 2026 19:45:08 GMT",
       "used": true
     },
     "fallback": {
@@ -644,9 +644,9 @@
     {
       "year": 2026,
       "file": "data/lotto/2026.json",
-      "draw_count": 197,
+      "draw_count": 198,
       "first_date": "2026-01-02",
-      "last_date": "2026-12-10"
+      "last_date": "2026-12-11"
     }
   ]
 }
