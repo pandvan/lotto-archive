@@ -4,7 +4,7 @@ Every Italian Lotto draw since **7 January 1939**, as plain JSON, updated automa
 by a GitHub Action.
 
 ```
-7,440 draws · 77,715 wheel results · 1939-01-07 → 2026-12-22
+7,441 draws · 77,726 wheel results · 1939-01-07 → 2026-12-24
 ```
 
 ## Layout
